@@ -1,0 +1,6 @@
+// checkpoint files
+.opt
+.pth
+.safetensors
+
+
